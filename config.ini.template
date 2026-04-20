@@ -1,0 +1,12 @@
+[sap]
+# Base URL of your SAP Fiori Launchpad (no trailing slash)
+base_url = https://your-sap-fiori-host.example.com
+
+# SAP report transaction code (used to build the report URL and iframe selector)
+report_id = S_ALR_87012284
+
+# Balance sheet structure key (visible in the report selection screen)
+estrutura_balanco = YOUR_STRUCTURE_CODE
+
+# Chart of accounts key
+plano_contas = YOUR_CHART_CODE

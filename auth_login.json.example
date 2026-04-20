@@ -1,0 +1,5 @@
+{
+  "_comment": "This file is generated automatically on first run (saved as auth_login.json). It stores your browser session so subsequent runs skip the MFA login. Never commit auth_login.json — it is excluded by .gitignore.",
+  "cookies": [],
+  "origins": []
+}
